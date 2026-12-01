@@ -1,5 +1,17 @@
 [
   {
+    "tipo": "photo_bloggy",
+    "texto": "Ya ni con el aire puedo respirar",
+    "imagenes": [
+      "images/post_img_1796152505253_0.jpg"
+    ],
+    "fechaLarga": "mar, 1 de diciembre de 2026",
+    "fechaCortas": "mar. 1 dic 2026",
+    "hora": "8:15 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-01T19:15:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Ya se termina el año y sigues sin aparecer",
     "imagenes": [],
