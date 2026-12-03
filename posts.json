@@ -1,5 +1,15 @@
 [
   {
+    "tipo": "clasico",
+    "texto": "Estoy en el lugar equivocado y nunca ha sido el momento correcto para estar en el.",
+    "imagenes": [],
+    "fechaLarga": "jue, 3 de diciembre de 2026",
+    "fechaCortas": "jue. 3 dic 2026",
+    "hora": "11:51 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-03T10:51:00.000Z"
+  },
+  {
     "tipo": "photo_bloggy",
     "texto": "Ya ni con el aire puedo respirar",
     "imagenes": [
