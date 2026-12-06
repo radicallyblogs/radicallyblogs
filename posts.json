@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Estas pendiente de esa persona mientras pasas el tiempo con otra. No? Hipócrita de mierda",
+    "imagenes": [],
+    "fechaLarga": "dom, 6 de diciembre de 2026",
+    "fechaCortas": "dom. 6 dic 2026",
+    "hora": "1:38 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-06T12:38:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Escribe un mensaje o un pensamiento...🤨",
     "imagenes": [],
     "fechaLarga": "dom, 6 de diciembre de 2026",
