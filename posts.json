@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "A mis espaldas todos, y a la frente nadie. Muerte rapida",
+    "imagenes": [],
+    "fechaLarga": "lun, 7 de diciembre de 2026",
+    "fechaCortas": "lun. 7 dic 2026",
+    "hora": "9:17 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-07T20:17:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Estoy en un muy mal punto de las paranoias ",
     "imagenes": [],
     "fechaLarga": "lun, 7 de diciembre de 2026",
