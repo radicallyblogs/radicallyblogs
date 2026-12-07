@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Estoy en un muy mal punto de las paranoias ",
+    "imagenes": [],
+    "fechaLarga": "lun, 7 de diciembre de 2026",
+    "fechaCortas": "lun. 7 dic 2026",
+    "hora": "8:51 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-07T07:51:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Por que no me regalas otro libro para cumplir como lo que nunca fuiste? El principito te escupiria en la cara de ver lo que estas provocando",
     "imagenes": [],
     "fechaLarga": "dom, 6 de diciembre de 2026",
