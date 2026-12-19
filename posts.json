@@ -1,5 +1,15 @@
 [
   {
+    "tipo": "clasico",
+    "texto": "Decir lo que siento está mal. Sentir está mal y tener necesidades está mal",
+    "imagenes": [],
+    "fechaLarga": "sáb, 19 de diciembre de 2026",
+    "fechaCortas": "sáb. 19 dic 2026",
+    "hora": "12:31 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-19T11:31:00.000Z"
+  },
+  {
     "tipo": "photo_bloggy",
     "texto": "Recuerdos del 2021 🏡",
     "imagenes": [
