@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Tengo pensados nuevas actualizaciones para el blog, pero mis ánimos se encuentran un poco despistados por el huracán en el que se ha convertido mi vida. Pero de todas formas amo tanto que sea así",
+    "imagenes": [],
+    "fechaLarga": "sáb, 19 de diciembre de 2026",
+    "fechaCortas": "sáb. 19 dic 2026",
+    "hora": "9:36 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-19T20:36:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Decir lo que siento está mal. Sentir está mal y tener necesidades está mal",
     "imagenes": [],
     "fechaLarga": "sáb, 19 de diciembre de 2026",
