@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Yo me cago en todo lo que se menea cuatrocientas mil millones de veces",
+    "imagenes": [],
+    "fechaLarga": "dom, 20 de diciembre de 2026",
+    "fechaCortas": "dom. 20 dic 2026",
+    "hora": "12:16 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-20T11:16:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "TRANSGRESOR Y SIN LIMITES",
     "imagenes": [],
     "fechaLarga": "dom, 20 de diciembre de 2026",
