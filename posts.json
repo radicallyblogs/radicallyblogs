@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Vaya Lunes mas alejador de mi estado emocional",
+    "imagenes": [],
+    "fechaLarga": "lun, 21 de diciembre de 2026",
+    "fechaCortas": "lun. 21 dic 2026",
+    "hora": "12:21 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-21T11:21:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Yo me cago en todo lo que se menea cuatrocientas mil millones de veces",
     "imagenes": [],
     "fechaLarga": "dom, 20 de diciembre de 2026",
