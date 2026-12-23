@@ -18,6 +18,14 @@ body {
     font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
+body.lightbox-scroll-lock {
+    position: fixed;
+    right: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+}
+
 /* 1. Las estrellas solo en la cabecera */
 .header-banner {
     width: 100%;
@@ -339,6 +347,10 @@ body {
     opacity: 1;
 }
 
+.lightbox-overlay.normal-bloggy-transition {
+    transition: opacity 150ms ease, visibility 150ms ease;
+}
+
 /* Imagen ampliada dentro del visor lightbox */
 .lightbox-img {
     max-width: 95%;        
@@ -354,6 +366,10 @@ body {
 /* Aplica la escala completa al activar el lightbox */
 .lightbox-overlay.active .lightbox-img {
     transform: scale(1); 
+}
+
+.lightbox-overlay.normal-bloggy-transition .lightbox-img {
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Botón para cerrar el lightbox */
@@ -802,7 +818,7 @@ body {
    ========================================================== */
 .pb-meta-icons {
     display: flex;
-    gap: 70px;                 /* [PC - Separación horizontal entre iconos] */
+    gap: 90px;                 /* [PC - Separación horizontal entre iconos] */
     color: #000000 !important; /* [PC - Color negro para los iconos y textos] */
     font-size: 20px;           /* [PC - Tamaño de fuente de iconos] */
     margin-bottom: 14px;       /* [PC - Margen inferior] */
@@ -812,8 +828,8 @@ body {
 }
 
 .pb-meta-icons svg {
-    width: 25px !important;    /* [PC - Ancho de iconos SVG] */
-    height: 25px !important;   /* [PC - Alto de iconos SVG] */
+    width: 30px !important;    /* [PC - Ancho de iconos SVG] */
+    height: 30px !important;   /* [PC - Alto de iconos SVG] */
     position: relative;        /* [PC - Posición relativa del icono SVG] */
     left: 0px !important;                 /* [PC - Posición X del icono SVG] */
     top: -2px !important;                  /* [PC - Posición Y del icono SVG] */
@@ -831,7 +847,7 @@ body {
         font-size: 18px !important;         /* [Móvil - Tamaño de fuente de iconos] */
         font-weight: 500 !important;        /* [Móvil - Grosor de fuente de iconos] */
         color: #000000 !important;          /* [Móvil - Color negro para iconos y textos] */
-        gap: 40px !important;               /* [Móvil - Separación entre iconos] */
+        gap: 63px !important;               /* [Móvil - Separación entre iconos] */
         margin-bottom: 0px !important;      /* [Móvil - Margen inferior] */
         position: relative !important;      /* [Móvil - Posición relativa de iconos] */
         left: 22px !important;               /* [Móvil - Posición X de iconos] */
@@ -839,8 +855,8 @@ body {
     }
 
     .pb-meta-icons svg {
-        width: 25px !important;             /* [Móvil - Ancho de iconos SVG] */
-        height: 25px !important;            /* [Móvil - Alto de iconos SVG] */
+        width: 28px !important;             /* [Móvil - Ancho de iconos SVG] */
+        height: 28px !important;            /* [Móvil - Alto de iconos SVG] */
         vertical-align: middle !important;  /* [Móvil - Alineación vertical] */
         position: relative !important;      /* [Móvil - Posición relativa del icono SVG] */
         left: -3px !important;               /* [Móvil - Posición X del icono SVG (Modifícalo si necesitas moverlos)] */
@@ -891,7 +907,7 @@ body {
 }
 
 .header-logo img {
-    max-height: 16px; /* [PC - Tamaño del Logo]: Cambia este valor para hacer el logo más grande o pequeño */
+    max-height: 40px; /* [PC - Tamaño del Logo]: Cambia este valor para hacer el logo más grande o pequeño */
     width: auto;
 
     position: relative; /* Permite mover el logo con top y left */
@@ -908,7 +924,7 @@ body {
     }
 
     .header-logo img {
-        max-height: 15px; /* [Móvil - Tamaño del Logo]: Tamaño adaptado para pantallas pequeñas */
+        max-height: 35px; /* [Móvil - Tamaño del Logo]: Tamaño adaptado para pantallas pequeñas */
         width: auto;
 
         position: relative; /* Permite mover el logo con top y left */
@@ -1124,7 +1140,7 @@ body.dark-mode .feed-container {
     .feed-container {
         border-radius: 30px !important;    /* Añade los bordes redondeados */
         overflow: hidden !important;        /* Respeta los bordes en los elementos internos */
-        margin-top: 50px !important;       /* <-- AQUÍ: Sube o baja este número (ej. 20px, 30px) para separarlo del logo */
+        margin-top: 20px !important;       /* <-- AQUÍ: Sube o baja este número (ej. 20px, 30px) para separarlo del logo */
     }
 }/* Eliminar el destello azul al tocar cualquier elemento en móviles (global) */
 *, *::before, *::after {
@@ -1369,7 +1385,7 @@ body.dark-mode .story-card img {
 /* ========================================================== */
 @media (min-width: 768px) {
     .feed-container {
-        margin-top: 65px !important; /* 🎛️ Sube o baja este valor a tu gusto solo para PC */
+        margin-top: 15px !important; /* 🎛️ Sube o baja este valor a tu gusto solo para PC */
     }
 }/* ========================================================== */
 /* 🖥️ UNIFICAR ESPACIADO INTERIOR EN PC (MODO CLARO Y OSCURO) */
@@ -2566,6 +2582,14 @@ body.dark-mode .feed-search-empty {
         box-shadow: none;
     }
 
+    .mobile-collapsed-logo {
+        display: none;
+        width: 35px;
+        height: 35px;
+        object-fit: contain;
+        object-position: center;
+    }
+
     .mobile-controls.is-collapsed .mobile-bottom-bar::before {
         border-radius: 50%;
         transform: scaleX(0.26);
@@ -2586,6 +2610,22 @@ body.dark-mode .feed-search-empty {
         visibility: visible;
         pointer-events: auto;
         transform: translateX(-50%) scale(1);
+    }
+
+    .mobile-controls.is-collapsed .mobile-collapsed-toggle > svg {
+        display: none;
+    }
+
+    .mobile-controls.is-collapsed .mobile-collapsed-logo-light {
+        display: block;
+    }
+
+    body.dark-mode .mobile-controls.is-collapsed .mobile-collapsed-logo-light {
+        display: none;
+    }
+
+    body.dark-mode .mobile-controls.is-collapsed .mobile-collapsed-logo-dark {
+        display: block;
     }
 
     .mobile-search-button {
