@@ -1,17 +1,5 @@
 [
   {
-    "tipo": "photo_bloggy",
-    "texto": "POEMAS DE VERANO 29.5",
-    "imagenes": [
-      "images/post_img_1798050348605_0.jpg"
-    ],
-    "fechaLarga": "sáb, 10 de mayo de 2025",
-    "fechaCortas": "sáb. 10 may 2025",
-    "hora": "1:03 a. m.",
-    "fijado": false,
-    "fechaCreacion": "2025-05-09T23:03:00.000Z"
-  },
-  {
     "tipo": "clasico",
     "texto": "Estoy terminando de pulir la nueva actualización de Diciembre de 2026 que incluirá nuevas funciones y añadiduras interactivas. Entre esas:\n\n- Barra de navegación flotante estable\ncon animación, y adaptada a los temas de color\n- Botón de búsqueda para filtrar cualquier publicación\nexistente y mostrarla en pantalla sin tener que ir hasta su cronología.\n\nDe momento eso, y luego mirare si implemento las funciones interactivas cuando las pruebe yo primero.",
     "imagenes": [],
@@ -2630,16 +2618,6 @@
   },
   {
     "tipo": "clasico",
-    "texto": "Me esta bajando una filtración como la regla",
-    "imagenes": [],
-    "fechaLarga": "dom, 27 de julio de 2025",
-    "fechaCortas": "dom. 27 jul 2025",
-    "hora": "8:34 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2025-07-27T18:34:00.000Z"
-  },
-  {
-    "tipo": "clasico",
     "texto": "Casi puedo ver la putísima luna.",
     "imagenes": [
       "images/post_img_1786218308856_new_0.png"
@@ -2649,6 +2627,16 @@
     "hora": "10:50 p. m.",
     "fijado": false,
     "fechaCreacion": "2025-07-27T20:50:00.000Z"
+  },
+  {
+    "tipo": "clasico",
+    "texto": "Me esta bajando una filtración como la regla",
+    "imagenes": [],
+    "fechaLarga": "dom, 27 de julio de 2025",
+    "fechaCortas": "dom. 27 jul 2025",
+    "hora": "8:34 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-07-27T18:34:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -2712,16 +2700,6 @@
   },
   {
     "tipo": "clasico",
-    "texto": "Ahora me siento solo.",
-    "imagenes": [],
-    "fechaLarga": "dom, 15 de junio de 2025",
-    "fechaCortas": "dom. 15 jun 2025",
-    "hora": "1:23 a. m.",
-    "fijado": false,
-    "fechaCreacion": "2025-06-14T23:23:00.000Z"
-  },
-  {
-    "tipo": "clasico",
     "texto": "Ya no me siento solo.",
     "imagenes": [],
     "fechaLarga": "dom, 15 de junio de 2025",
@@ -2729,6 +2707,16 @@
     "hora": "1:53 a. m.",
     "fijado": false,
     "fechaCreacion": "2025-06-14T23:53:00.000Z"
+  },
+  {
+    "tipo": "clasico",
+    "texto": "Ahora me siento solo.",
+    "imagenes": [],
+    "fechaLarga": "dom, 15 de junio de 2025",
+    "fechaCortas": "dom. 15 jun 2025",
+    "hora": "1:23 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-06-14T23:23:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -2814,6 +2802,18 @@
     "hora": "3:15 a. m.",
     "fijado": false,
     "fechaCreacion": "2025-05-10T01:15:00.000Z"
+  },
+  {
+    "tipo": "photo_bloggy",
+    "texto": "POEMAS DE VERANO 29.5",
+    "imagenes": [
+      "images/post_img_1798050348605_0.jpg"
+    ],
+    "fechaLarga": "sáb, 10 de mayo de 2025",
+    "fechaCortas": "sáb. 10 may 2025",
+    "hora": "1:03 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-05-09T23:03:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -2911,28 +2911,6 @@
   },
   {
     "tipo": "clasico",
-    "texto": "Cuando nos estábamos conociendo hace un año",
-    "imagenes": [
-      "images/post_img_1786216436105_new_0.png"
-    ],
-    "fechaLarga": "vie, 21 de febrero de 2025",
-    "fechaCortas": "vie. 21 feb 2025",
-    "hora": "3:41 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2025-02-21T14:41:00.000Z"
-  },
-  {
-    "tipo": "clasico",
-    "texto": "Estoy estúpido con lo de rememorar cosas de hace un año",
-    "imagenes": [],
-    "fechaLarga": "vie, 21 de febrero de 2025",
-    "fechaCortas": "vie. 21 feb 2025",
-    "hora": "4:28 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2025-02-21T15:28:00.000Z"
-  },
-  {
-    "tipo": "clasico",
     "texto": "Los escritos que os mostre de un descenso al ascenso son solo una pequeña parte de todo lo que tengo para mostraros.",
     "imagenes": [],
     "fechaLarga": "vie, 14 de marzo de 2025",
@@ -3025,6 +3003,28 @@
   },
   {
     "tipo": "clasico",
+    "texto": "Estoy estúpido con lo de rememorar cosas de hace un año",
+    "imagenes": [],
+    "fechaLarga": "vie, 21 de febrero de 2025",
+    "fechaCortas": "vie. 21 feb 2025",
+    "hora": "4:28 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-02-21T15:28:00.000Z"
+  },
+  {
+    "tipo": "clasico",
+    "texto": "Cuando nos estábamos conociendo hace un año",
+    "imagenes": [
+      "images/post_img_1786216436105_new_0.png"
+    ],
+    "fechaLarga": "vie, 21 de febrero de 2025",
+    "fechaCortas": "vie. 21 feb 2025",
+    "hora": "3:41 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-02-21T14:41:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Aun, orgulloso por el aniversario de Motionless el cual llevaba esperando mucho tiempo, por no decir exactamente un año, ahora tengo que agradecer mas que festejar, agradecer por el orden que le estoy dando a las cosas. Solo quiero deciros que hago esto por el crecimiento enriquecedor, sin embargo, en lo mas personal he tenido algunos inconvenientes, sobre todo puntuales que no han intervenido para nada en mi camino para con lo que tengo pensado llevar a cabo, simplemente se ha hecho puntillas con el tiempo, cosa que para mi es solo un imprevisto por mas proyectado que estuviese.",
     "imagenes": [],
     "fechaLarga": "mié, 5 de febrero de 2025",
@@ -3084,6 +3084,18 @@
     "hora": "10:58 a. m.",
     "fijado": false,
     "fechaCreacion": "2025-01-01T09:58:00.000Z"
+  },
+  {
+    "tipo": "photo_bloggy",
+    "texto": "UN DESCENSO AL ASCENSO.\nEs momento de ponerse a escribir de verdad!",
+    "imagenes": [
+      "images/post_img_1798055173599_0.png"
+    ],
+    "fechaLarga": "mar, 31 de diciembre de 2024",
+    "fechaCortas": "mar. 31 dic 2024",
+    "hora": "9:50 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-12-31T20:50:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -3249,16 +3261,6 @@
   },
   {
     "tipo": "clasico",
-    "texto": "Yo no soy un tio chill de cojones, yo soy un tarado de las narices",
-    "imagenes": [],
-    "fechaLarga": "mar, 3 de diciembre de 2024",
-    "fechaCortas": "mar. 3 dic 2024",
-    "hora": "2:41 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2024-12-03T13:41:00.000Z"
-  },
-  {
-    "tipo": "clasico",
     "texto": "2025",
     "imagenes": [
       "images/post_img_1786211037285_new_0.png"
@@ -3268,6 +3270,16 @@
     "hora": "11:09 p. m.",
     "fijado": false,
     "fechaCreacion": "2024-12-03T22:09:00.000Z"
+  },
+  {
+    "tipo": "clasico",
+    "texto": "Yo no soy un tio chill de cojones, yo soy un tarado de las narices",
+    "imagenes": [],
+    "fechaLarga": "mar, 3 de diciembre de 2024",
+    "fechaCortas": "mar. 3 dic 2024",
+    "hora": "2:41 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-12-03T13:41:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -3621,6 +3633,16 @@
   },
   {
     "tipo": "clasico",
+    "texto": "Estoy diseñando el port de PC para la pagina de Loonermorejourney utilizando mi mas sentido trato por los formatos curvados y plegados",
+    "imagenes": [],
+    "fechaLarga": "mié, 5 de junio de 2024",
+    "fechaCortas": "mié. 5 jun 2024",
+    "hora": "6:20 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-06-05T16:20:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Estaba buscando algo pero me encontre con esto, y en ninguna parte ponía \"no reventarlas\"",
     "imagenes": [
       "images/post_img_1786207810539_new_0.jpeg"
@@ -3630,26 +3652,6 @@
     "hora": "6:12 p. m.",
     "fijado": false,
     "fechaCreacion": "2024-06-01T16:12:00.000Z"
-  },
-  {
-    "tipo": "clasico",
-    "texto": "¿Salir un sábado de fiesta con la estirpe que hay por ahí? pero si eso seria ir para atras en la vida",
-    "imagenes": [],
-    "fechaLarga": "mar, 7 de mayo de 2024",
-    "fechaCortas": "mar. 7 may 2024",
-    "hora": "11:25 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2024-05-07T21:25:00.000Z"
-  },
-  {
-    "tipo": "clasico",
-    "texto": "Estoy diseñando el port de PC para la pagina de Loonermorejourney utilizando mi mas sentido trato por los formatos curvados y plegados",
-    "imagenes": [],
-    "fechaLarga": "mié, 5 de junio de 2024",
-    "fechaCortas": "mié. 5 jun 2024",
-    "hora": "6:20 p. m.",
-    "fijado": false,
-    "fechaCreacion": "2024-06-05T16:20:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -3665,13 +3667,13 @@
   },
   {
     "tipo": "clasico",
-    "texto": "Yo no suelo tener fecha ni horario para bloguear, de normal solo lo hago cuando veo que es por asi decirlo el momento, tampoco quiero estar activo ya que lo que subo suele ser mas propio de mi, no temas actuales ni sociales. Además, estoy pasando por embrollos emocionales personales y la única fuente que tengo para aguantar todo lo que me esta pasando es el internet, cosa que para nada esta bien y aun que lo lleve haciendo muchos años, sigue sin ser la solución, pero me e acostumbrado, menos mal tengo este espacio donde puedo meridar un poco el dolor",
+    "texto": "¿Salir un sábado de fiesta con la estirpe que hay por ahí? pero si eso seria ir para atras en la vida",
     "imagenes": [],
     "fechaLarga": "mar, 7 de mayo de 2024",
     "fechaCortas": "mar. 7 may 2024",
-    "hora": "8:31 p. m.",
+    "hora": "11:25 p. m.",
     "fijado": false,
-    "fechaCreacion": "2024-05-07T18:31:00.000Z"
+    "fechaCreacion": "2024-05-07T21:25:00.000Z"
   },
   {
     "tipo": "clasico",
@@ -3684,6 +3686,16 @@
     "hora": "8:40 p. m.",
     "fijado": false,
     "fechaCreacion": "2024-05-07T18:40:00.000Z"
+  },
+  {
+    "tipo": "clasico",
+    "texto": "Yo no suelo tener fecha ni horario para bloguear, de normal solo lo hago cuando veo que es por asi decirlo el momento, tampoco quiero estar activo ya que lo que subo suele ser mas propio de mi, no temas actuales ni sociales. Además, estoy pasando por embrollos emocionales personales y la única fuente que tengo para aguantar todo lo que me esta pasando es el internet, cosa que para nada esta bien y aun que lo lleve haciendo muchos años, sigue sin ser la solución, pero me e acostumbrado, menos mal tengo este espacio donde puedo meridar un poco el dolor",
+    "imagenes": [],
+    "fechaLarga": "mar, 7 de mayo de 2024",
+    "fechaCortas": "mar. 7 may 2024",
+    "hora": "8:31 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-05-07T18:31:00.000Z"
   },
   {
     "tipo": "clasico",
