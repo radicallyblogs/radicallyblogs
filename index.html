@@ -19,16 +19,9 @@
         <div class="header-logo">
             <img src="logo.png" alt="Logo Radically">
         </div>
-        <div class="theme-switch-wrapper">
-            <input type="checkbox" id="dark-mode-switch" />
-            <label for="dark-mode-switch" class="switch-label">
-                <svg class="switch-icon sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                <svg class="switch-icon moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </label>
-        </div>
     </header>
 
-    <div class="feed-container">
+    <div class="feed-container" id="feedContainer">
         <section class="profile-section" aria-label="Perfil">
             <img class="profile-avatar" src="avatar.jpeg" alt="Foto de perfil de felipeortegareyes">
             <h1 class="profile-username">felipeortegareyes</h1>
@@ -36,6 +29,7 @@
             <p class="profile-description" id="profile-description"></p>
         </section>
 
+        <div class="feed-content-view" id="feedContentView">
         <h2 class="feed-title">Actualidad</h2>
 
         <!-- SECCIÓN DE HISTORIAS -->
@@ -56,8 +50,8 @@
         </section>
 
         <!-- SECCIÓN DE POSTS -->
-        <h2 class="posts-heading">
-            <span>Posts recientes</span>
+        <h2 class="posts-heading" id="postsHeading">
+            <span id="postsHeadingText">Posts recientes</span>
             <svg class="section-title-icon globe-title-icon" viewBox="0 0 48 48" aria-hidden="true">
                 <defs>
                     <clipPath id="globe-clip">
@@ -70,10 +64,82 @@
                 </g>
                 <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
             </svg>
+            <svg class="section-title-icon photo-title-icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="5" y="7" width="38" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
+                <circle cx="16" cy="18" r="4" fill="none" stroke="currentColor" stroke-width="2.5"></circle>
+                <path d="m8 36 11-11 7 7 6-6 8 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
         </h2>
         <div id="feed-posts"></div>
         <button id="btn-load-more" onclick="cargarMas()" style="display: none;">Cargar más</button>
+        </div>
     </div>
+
+    <div class="desktop-controls" id="desktopControls">
+        <button class="utility-icon-button desktop-search-button" id="desktopSearchButton" type="button" aria-label="Buscar publicaciones" title="Buscar publicaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <div class="desktop-menu-wrapper">
+            <button class="utility-icon-button dots-button" id="desktopMenuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="desktopMenu" title="Menú">
+                <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="7" r="2.5"></circle><circle cx="31.3" cy="13.5" r="2.5"></circle><circle cx="31.3" cy="26.5" r="2.5"></circle><circle cx="20" cy="33" r="2.5"></circle><circle cx="8.7" cy="26.5" r="2.5"></circle><circle cx="8.7" cy="13.5" r="2.5"></circle></svg>
+            </button>
+            <div class="desktop-menu" id="desktopMenu" aria-hidden="true">
+                <button class="menu-navigation-item is-active" type="button" data-feed-view="inicio" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"></path></svg>
+                    <span>Inicio</span>
+                </button>
+                <button class="menu-navigation-item" type="button" data-feed-view="media" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="m21 15-5-5L5 21"></path></svg>
+                    <span>Media</span>
+                </button>
+                <div class="desktop-menu-theme">
+                    <span id="desktopThemeLabel">Luz</span>
+                    <div class="theme-switch-wrapper">
+                        <input type="checkbox" id="dark-mode-switch" />
+                        <label for="dark-mode-switch" class="switch-label" aria-label="Cambiar tema">
+                            <svg class="switch-icon sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                            <svg class="switch-icon moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-controls" id="mobileControls">
+        <nav class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Controles del blog">
+            <div class="mobile-bar-actions">
+                <button class="mobile-nav-item is-active" type="button" data-feed-view="inicio" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"></path></svg>
+                    <span>Inicio</span>
+                </button>
+                <button class="mobile-nav-item" type="button" data-feed-view="media" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="m21 15-5-5L5 21"></path></svg>
+                    <span>Media</span>
+                </button>
+                <button class="mobile-theme-button" id="mobileThemeButton" type="button" aria-label="Activar modo oscuro" title="Cambiar tema">
+                    <svg class="mobile-theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+                    <svg class="mobile-theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path></svg>
+                    <span id="mobileThemeLabel">Luz</span>
+                </button>
+            </div>
+            <button class="mobile-collapsed-toggle dots-button" id="mobileCollapsedToggle" type="button" aria-label="Mostrar controles" aria-expanded="true">
+                <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="7" r="2.5"></circle><circle cx="31.3" cy="13.5" r="2.5"></circle><circle cx="31.3" cy="26.5" r="2.5"></circle><circle cx="20" cy="33" r="2.5"></circle><circle cx="8.7" cy="26.5" r="2.5"></circle><circle cx="8.7" cy="13.5" r="2.5"></circle></svg>
+            </button>
+        </nav>
+        <button class="utility-icon-button mobile-search-button" id="mobileSearchButton" type="button" aria-label="Buscar publicaciones" title="Buscar publicaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+    </div>
+
+    <section class="feed-search-panel" id="feedSearchPanel" aria-label="Buscar publicaciones" aria-hidden="true">
+        <div class="feed-search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="feedSearchInput" type="search" placeholder="Buscar en todos los posts" autocomplete="off" aria-label="Buscar en todos los posts">
+            <button id="closeSearchButton" type="button" aria-label="Cerrar búsqueda" title="Cerrar búsqueda">&times;</button>
+        </div>
+        <p class="feed-search-status" id="feedSearchStatus" aria-live="polite"></p>
+    </section>
 
     <!-- Lightbox de Posts -->
     <div id="imageLightbox" class="lightbox-overlay" onclick="cerrarLightboxAlFondo(event)">
@@ -108,6 +174,12 @@
         let postsGlobal = [];
         let historiasData = [];
         let postsMostradosCount = 10;
+        let photoBloggysMostradosCount = 10;
+        let consultaFeed = '';
+        let vistaFeedActual = 'inicio';
+        let animacionUltimoPostEjecutada = false;
+        let observadorUltimoPost = null;
+        let temporizadorTransicionFeed = null;
 
         function renderizarDescripcionPerfil(descripcion) {
             const elemento = document.getElementById('profile-description');
@@ -176,6 +248,15 @@
             try {
                 const response = await fetch('posts.json');
                 postsGlobal = await response.json();
+                if (Array.isArray(postsGlobal)) {
+                    postsGlobal.sort((postA, postB) => {
+                        const fechaA = new Date(postA.fechaCreacion).getTime();
+                        const fechaB = new Date(postB.fechaCreacion).getTime();
+                        if (!Number.isFinite(fechaA)) return Number.isFinite(fechaB) ? 1 : 0;
+                        if (!Number.isFinite(fechaB)) return -1;
+                        return fechaB - fechaA;
+                    });
+                }
                 renderizarFeedPosts();
             } catch (error) {
                 console.error("Error al cargar posts:", error);
@@ -246,7 +327,7 @@ function obtenerFechaPublicacion(post, fechaOriginal, ocultarFechaEnHoras = fals
             let postHTML = '';
             const horaLimpia = limpiarHora(post.hora);
             const indicadorPin = post.fijado ? iconoPinSvg : '';
-            const indicadorUltimoPost = esUltimoPost ? '<span class="last-post-badge">último post</span>' : '';
+            const indicadorUltimoPost = esUltimoPost ? '<span class="last-post-badge is-pending">último post</span>' : '';
 
             const fechaLargaLimpia = limpiarFecha(post.fechaLarga);
             const fechaCortasLimpia = limpiarFecha(post.fechaCortas);
@@ -355,28 +436,81 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
             return mes.charAt(0).toLocaleUpperCase('es-ES') + mes.slice(1);
         }
 
+        function normalizarTextoBusqueda(texto) {
+            return String(texto || '')
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLocaleLowerCase('es');
+        }
+
+        function coincideConBusqueda(post, consulta) {
+            const campos = [
+                post.texto,
+                post.tipo,
+                post.fechaLarga,
+                post.fechaCortas,
+                post.hora,
+                post.imagen,
+                ...(Array.isArray(post.imagenes) ? post.imagenes : [])
+            ];
+            return campos.some(campo => normalizarTextoBusqueda(campo).includes(consulta));
+        }
+
+        function observarUltimoPost() {
+            if (observadorUltimoPost) observadorUltimoPost.disconnect();
+            const badge = document.querySelector('#feed-posts .last-post-badge');
+            if (!badge) return;
+            if (animacionUltimoPostEjecutada || !('IntersectionObserver' in window)) {
+                badge.classList.remove('is-pending');
+                return;
+            }
+
+            observadorUltimoPost = new IntersectionObserver(entries => {
+                if (!entries.some(entry => entry.isIntersecting)) return;
+                badge.classList.remove('is-pending');
+                badge.classList.add('is-in-view');
+                animacionUltimoPostEjecutada = true;
+                observadorUltimoPost.disconnect();
+                observadorUltimoPost = null;
+            }, { threshold: 0.25 });
+            observadorUltimoPost.observe(badge);
+        }
+
         function renderizarFeedPosts() {
     const container = document.getElementById('feed-posts');
     if (!container) return;
-    container.innerHTML = '';
 
     if (!postsGlobal || !Array.isArray(postsGlobal)) return;
 
-    const postsFijados = postsGlobal.filter(post => post.fijado === true);
+    const consulta = normalizarTextoBusqueda(consultaFeed.trim());
+    const enBusqueda = consulta.length > 0;
+    const esMedia = vistaFeedActual === 'media';
+    const postsDeVista = postsGlobal
+        .map((post, index) => ({ post, index }))
+        .filter(({ post }) => !esMedia || post.tipo === 'photo_bloggy');
+    const cantidadMostrada = esMedia ? photoBloggysMostradosCount : postsMostradosCount;
+    const postsFijados = enBusqueda || esMedia ? [] : postsGlobal.filter(post => post.fijado === true);
+    document.getElementById('feedContentView').classList.toggle('is-media-view', esMedia);
+    document.getElementById('postsHeadingText').textContent = esMedia ? 'Photo Bloggys' : 'Posts recientes';
     const pinnedSection = document.getElementById('pinned-posts-section');
     const pinnedContainer = document.getElementById('pinned-posts');
     if (pinnedSection && pinnedContainer) {
         pinnedSection.style.display = postsFijados.length > 0 ? 'block' : 'none';
-        pinnedContainer.innerHTML = postsFijados.map(post => generarHtmlPost(post)).join('');
+        if (!enBusqueda) {
+            pinnedContainer.innerHTML = postsFijados.map(post => generarHtmlPost(post)).join('');
+        }
     }
 
-    const postsParaMostrar = postsGlobal.slice(0, postsMostradosCount);
+    const postsParaMostrar = postsDeVista
+        .filter(({ post }, index) => enBusqueda
+            ? coincideConBusqueda(post, consulta)
+            : index < cantidadMostrada);
     const ultimosPostsPorMes = new Map();
     let fechaPostMasReciente = null;
     let mesActivo = null;
     let indicePostMasReciente = -1;
 
-    postsGlobal.forEach((post, index) => {
+    postsDeVista.forEach(({ post, index }) => {
         const claveMes = obtenerClaveMes(post);
         if (!claveMes) return;
         const fecha = new Date(post.fechaCreacion);
@@ -392,19 +526,36 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
         }
     });
 
-    postsParaMostrar.forEach((post, index) => {
+    const htmlPosts = [];
+    postsParaMostrar.forEach(({ post, index }) => {
         const claveMes = obtenerClaveMes(post);
         const ultimoPostDelMes = claveMes ? ultimosPostsPorMes.get(claveMes) : null;
 
-        if (ultimoPostDelMes && claveMes !== mesActivo && ultimoPostDelMes.index === index) {
-            container.innerHTML += `<h2 class="month-heading">${obtenerTituloMes(post)}</h2>`;
+        if (!enBusqueda && ultimoPostDelMes && claveMes !== mesActivo && ultimoPostDelMes.index === index) {
+            htmlPosts.push(`<h2 class="month-heading">${obtenerTituloMes(post)}</h2>`);
         }
-        container.innerHTML += generarHtmlPost(post, index === indicePostMasReciente);
+        htmlPosts.push(generarHtmlPost(post, index === indicePostMasReciente));
     });
+
+    if (postsParaMostrar.length === 0 && (enBusqueda || esMedia)) {
+        const mensajeVacio = enBusqueda
+            ? 'No se encontraron publicaciones.'
+            : 'Aún no hay Photo Bloggys.';
+        htmlPosts.push(`<p class="feed-search-empty">${mensajeVacio}</p>`);
+    }
+    container.innerHTML = htmlPosts.join('');
+    observarUltimoPost();
+
+    const estadoBusqueda = document.getElementById('feedSearchStatus');
+    if (estadoBusqueda) {
+        estadoBusqueda.textContent = enBusqueda
+            ? `${postsParaMostrar.length} ${postsParaMostrar.length === 1 ? 'publicación encontrada' : 'publicaciones encontradas'}`
+            : '';
+    }
 
     const btnCargarMas = document.getElementById('btn-load-more');
     if (btnCargarMas) {
-        if (postsMostradosCount < postsGlobal.length) {
+        if (!enBusqueda && cantidadMostrada < postsDeVista.length) {
             btnCargarMas.style.display = 'block';
         } else {
             btnCargarMas.style.display = 'none';
@@ -413,9 +564,100 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
 }
 
 function cargarMas() {
-    postsMostradosCount += 10;
+    if (consultaFeed.trim()) return;
+    if (vistaFeedActual === 'media') {
+        photoBloggysMostradosCount += 10;
+    } else {
+        postsMostradosCount += 10;
+    }
     renderizarFeedPosts();
 }
+
+function cambiarVistaFeed(vista) {
+    if (vista !== 'inicio' && vista !== 'media') return;
+    if (vistaFeedActual === vista) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+    }
+
+    const feedContainer = document.getElementById('feedContainer');
+    const feedContentView = document.getElementById('feedContentView');
+    if (temporizadorTransicionFeed) clearTimeout(temporizadorTransicionFeed);
+    feedContentView.querySelectorAll('.feed-transition-layer').forEach(layer => layer.remove());
+    feedContentView.classList.remove('feed-entering-from-left', 'feed-entering-from-right');
+    feedContainer.classList.add('is-feed-transitioning');
+
+    const vistaSaliente = feedContentView.cloneNode(true);
+    vistaSaliente.removeAttribute('id');
+    vistaSaliente.setAttribute('aria-hidden', 'true');
+    vistaSaliente.inert = true;
+    vistaSaliente.classList.remove('feed-entering-from-left', 'feed-entering-from-right');
+    vistaSaliente.classList.add('feed-transition-layer', vista === 'media' ? 'feed-exit-left' : 'feed-exit-right');
+    feedContentView.appendChild(vistaSaliente);
+
+    vistaFeedActual = vista;
+
+    document.querySelectorAll('[data-feed-view]').forEach(button => {
+        const isActive = button.dataset.feedView === vista;
+        button.classList.toggle('is-active', isActive);
+        button.setAttribute('aria-pressed', String(isActive));
+    });
+
+    renderizarFeedPosts();
+    feedContentView.classList.add(vista === 'media' ? 'feed-entering-from-right' : 'feed-entering-from-left');
+
+    temporizadorTransicionFeed = setTimeout(() => {
+        vistaSaliente.remove();
+        feedContainer.classList.remove('is-feed-transitioning');
+        feedContentView.classList.remove('feed-entering-from-left', 'feed-entering-from-right');
+        temporizadorTransicionFeed = null;
+    }, 300);
+}
+
+function abrirBusqueda() {
+    const panel = document.getElementById('feedSearchPanel');
+    const input = document.getElementById('feedSearchInput');
+    panel.classList.add('is-open');
+    panel.setAttribute('aria-hidden', 'false');
+    document.querySelectorAll('.desktop-search-button, .mobile-search-button').forEach(button => {
+        button.classList.add('is-active');
+    });
+    requestAnimationFrame(() => input.focus());
+}
+
+function cerrarBusqueda() {
+    const panel = document.getElementById('feedSearchPanel');
+    const input = document.getElementById('feedSearchInput');
+    document.getElementById('mobileControls').classList.remove('has-search-query');
+    panel.classList.remove('is-open');
+    panel.setAttribute('aria-hidden', 'true');
+    document.querySelectorAll('.desktop-search-button, .mobile-search-button').forEach(button => {
+        button.classList.remove('is-active');
+    });
+    input.value = '';
+    consultaFeed = '';
+    renderizarFeedPosts();
+}
+
+document.getElementById('desktopSearchButton').addEventListener('click', abrirBusqueda);
+document.getElementById('mobileSearchButton').addEventListener('click', abrirBusqueda);
+document.getElementById('closeSearchButton').addEventListener('click', cerrarBusqueda);
+document.addEventListener('pointerdown', event => {
+    const panel = document.getElementById('feedSearchPanel');
+    const input = document.getElementById('feedSearchInput');
+    const clickEnBotonBusqueda = event.target.closest('.desktop-search-button, .mobile-search-button');
+    if (panel.classList.contains('is-open') && !input.value.trim() && !panel.contains(event.target) && !clickEnBotonBusqueda) {
+        cerrarBusqueda();
+    }
+});
+let temporizadorBusqueda = null;
+document.getElementById('feedSearchInput').addEventListener('input', event => {
+    consultaFeed = event.target.value;
+    const consultaMovilActiva = window.matchMedia('(max-width: 768px)').matches && Boolean(consultaFeed.trim());
+    document.getElementById('mobileControls').classList.toggle('has-search-query', consultaMovilActiva);
+    clearTimeout(temporizadorBusqueda);
+    temporizadorBusqueda = setTimeout(renderizarFeedPosts, 120);
+});
     </script>
 
     <!-- 3. BLOQUE DE HISTORIAS (Separado e independiente) -->
@@ -609,10 +851,15 @@ function cargarMas() {
         }
 
         const darkModeSwitch = document.getElementById('dark-mode-switch');
+        const mobileThemeButton = document.getElementById('mobileThemeButton');
 
 function aplicarTema(activo) {
     document.body.classList.toggle('dark-mode', activo);
     darkModeSwitch.checked = activo;
+    const etiquetaTema = activo ? 'Oscuro' : 'Luz';
+    document.getElementById('desktopThemeLabel').textContent = etiquetaTema;
+    document.getElementById('mobileThemeLabel').textContent = etiquetaTema;
+    mobileThemeButton.setAttribute('aria-label', activo ? 'Activar modo claro' : 'Activar modo oscuro');
 }
 
 function temaAutomaticoSegunHora() {
@@ -642,17 +889,140 @@ function actualizarTema() {
     aplicarTema(temaAutomaticoSegunHora());
 }
 
-darkModeSwitch.addEventListener('change', () => {
-    const activo = darkModeSwitch.checked;
-
+function guardarPreferenciaTema(activo) {
     localStorage.setItem('darkModeOverride', String(activo));
     localStorage.setItem('darkModeOverrideUntil', String(Date.now() + (5 * 60 * 60 * 1000)));
-
     aplicarTema(activo);
+}
+
+darkModeSwitch.addEventListener('change', () => guardarPreferenciaTema(darkModeSwitch.checked));
+mobileThemeButton.addEventListener('click', () => {
+    guardarPreferenciaTema(!document.body.classList.contains('dark-mode'));
 });
 
 actualizarTema();
 setInterval(actualizarTema, 60 * 1000);
+
+const desktopMenuToggle = document.getElementById('desktopMenuToggle');
+const desktopMenu = document.getElementById('desktopMenu');
+
+function establecerMenuEscritorioAbierto(abierto) {
+    desktopMenu.classList.toggle('is-open', abierto);
+    desktopMenuToggle.classList.toggle('is-active', abierto);
+    desktopMenu.setAttribute('aria-hidden', String(!abierto));
+    desktopMenuToggle.setAttribute('aria-expanded', String(abierto));
+    desktopMenuToggle.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+}
+
+desktopMenuToggle.addEventListener('click', () => {
+    establecerMenuEscritorioAbierto(!desktopMenu.classList.contains('is-open'));
+});
+
+document.querySelectorAll('[data-feed-view]').forEach(button => {
+    button.addEventListener('click', () => {
+        cambiarVistaFeed(button.dataset.feedView);
+    });
+});
+
+document.addEventListener('click', event => {
+    if (!event.target.closest('.desktop-menu-wrapper')) {
+        establecerMenuEscritorioAbierto(false);
+    }
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        cerrarBusqueda();
+        establecerMenuEscritorioAbierto(false);
+    }
+});
+
+const mobileControls = document.getElementById('mobileControls');
+const mobileBottomBar = document.getElementById('mobileBottomBar');
+const mobileCollapsedToggle = document.getElementById('mobileCollapsedToggle');
+const mobileBreakpoint = window.matchMedia('(max-width: 768px)');
+let gestoTactilActivo = false;
+let ultimaPosicionScroll = window.scrollY;
+let temporizadorReaperturaControles = null;
+const esperaScrollQuieto = 220;
+
+function establecerControlesMovilesContraidos(contraidos) {
+    mobileControls.classList.toggle('is-collapsed', contraidos);
+    mobileBottomBar.classList.toggle('is-collapsed', contraidos);
+    mobileCollapsedToggle.setAttribute('aria-expanded', String(!contraidos));
+    mobileCollapsedToggle.setAttribute('aria-label', contraidos ? 'Mostrar controles' : 'Controles visibles');
+}
+
+mobileCollapsedToggle.addEventListener('click', () => {
+    clearTimeout(temporizadorReaperturaControles);
+    establecerControlesMovilesContraidos(false);
+});
+
+window.addEventListener('touchstart', () => {
+    if (!mobileBreakpoint.matches) return;
+    clearTimeout(temporizadorReaperturaControles);
+    gestoTactilActivo = true;
+    ultimaPosicionScroll = window.scrollY;
+}, { passive: true });
+
+function programarReaperturaTrasScroll() {
+    clearTimeout(temporizadorReaperturaControles);
+    if (!mobileBreakpoint.matches || gestoTactilActivo) return;
+
+    temporizadorReaperturaControles = setTimeout(() => {
+        if (!gestoTactilActivo) establecerControlesMovilesContraidos(false);
+    }, esperaScrollQuieto);
+}
+
+function terminarGestoTactil() {
+    if (!mobileBreakpoint.matches || !gestoTactilActivo) return;
+    gestoTactilActivo = false;
+    ultimaPosicionScroll = window.scrollY;
+    if (mobileControls.classList.contains('is-collapsed')) {
+        programarReaperturaTrasScroll();
+    }
+}
+
+window.addEventListener('touchend', terminarGestoTactil, { passive: true });
+window.addEventListener('touchcancel', terminarGestoTactil, { passive: true });
+
+window.addEventListener('scroll', () => {
+    if (!mobileBreakpoint.matches) {
+        clearTimeout(temporizadorReaperturaControles);
+        establecerControlesMovilesContraidos(false);
+        ultimaPosicionScroll = window.scrollY;
+        return;
+    }
+
+    const posicionActual = window.scrollY;
+    const diferencia = posicionActual - ultimaPosicionScroll;
+
+    if (gestoTactilActivo && diferencia > 3 && posicionActual > 30) {
+        establecerControlesMovilesContraidos(true);
+    } else if (diferencia < -3) {
+        clearTimeout(temporizadorReaperturaControles);
+        establecerControlesMovilesContraidos(false);
+    }
+
+    ultimaPosicionScroll = posicionActual;
+    if (!gestoTactilActivo && mobileControls.classList.contains('is-collapsed')) {
+        programarReaperturaTrasScroll();
+    }
+}, { passive: true });
+
+window.addEventListener('scrollend', () => {
+    if (!mobileBreakpoint.matches || gestoTactilActivo) return;
+    clearTimeout(temporizadorReaperturaControles);
+    if (mobileControls.classList.contains('is-collapsed')) {
+        establecerControlesMovilesContraidos(false);
+    }
+}, { passive: true });
+
+mobileBreakpoint.addEventListener('change', () => {
+    clearTimeout(temporizadorReaperturaControles);
+    gestoTactilActivo = false;
+    establecerControlesMovilesContraidos(false);
+});
     </script>
 </body>
 </html>
