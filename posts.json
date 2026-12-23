@@ -3924,6 +3924,18 @@
     "fechaCreacion": "2024-03-16T10:59:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Yoo, yi pi ka yei!!!",
+    "imagenes": [
+      "images/post_img_1798056569578_0.jpg"
+    ],
+    "fechaLarga": "mar, 12 de marzo de 2024",
+    "fechaCortas": "mar. 12 mar 2024",
+    "hora": "11:42 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-03-12T22:42:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Haber malditos lectores come letras, ahí tenéis algo nuevo viejo para que no me añoréis tanto, putos llorones de mierda.",
     "imagenes": [],
