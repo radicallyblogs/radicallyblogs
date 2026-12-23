@@ -1,5 +1,17 @@
 [
   {
+    "tipo": "photo_bloggy",
+    "texto": "POEMAS DE VERANO 29.5",
+    "imagenes": [
+      "images/post_img_1798050348605_0.jpg"
+    ],
+    "fechaLarga": "sáb, 10 de mayo de 2025",
+    "fechaCortas": "sáb. 10 may 2025",
+    "hora": "1:03 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-05-09T23:03:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Estoy terminando de pulir la nueva actualización de Diciembre de 2026 que incluirá nuevas funciones y añadiduras interactivas. Entre esas:\n\n- Barra de navegación flotante estable\ncon animación, y adaptada a los temas de color\n- Botón de búsqueda para filtrar cualquier publicación\nexistente y mostrarla en pantalla sin tener que ir hasta su cronología.\n\nDe momento eso, y luego mirare si implemento las funciones interactivas cuando las pruebe yo primero.",
     "imagenes": [],
