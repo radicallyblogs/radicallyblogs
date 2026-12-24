@@ -1128,15 +1128,35 @@ body.dark-mode .feed-container {
 /* ========================================== */
 @media (max-width: 768px) {
     
-    /* 1. Fondo de estrellas activo en el body del móvil */
+    /* A single fixed wallpaper layer avoids mobile background-attachment jumps. */
     body {
-        background-image: url('fondo.jpg') !important;
-        background-size: cover !important;
-        background-position: center !important;
-        background-attachment: fixed !important;
+        isolation: isolate;
+        background: transparent !important;
     }
 
-    /* 2. El contenedor mantiene su tamaño original, solo se redondean los bordes */
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100lvh;
+        z-index: -1;
+        background-image: url('fondo.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        pointer-events: none;
+    }
+
+    .header-banner {
+        background: transparent !important;
+        background-image: none !important;
+        background-attachment: scroll !important;
+    }
+
+    /* The feed keeps its existing mobile shape and spacing. */
     .feed-container {
         border-radius: 30px !important;    /* Añade los bordes redondeados */
         overflow: hidden !important;        /* Respeta los bordes en los elementos internos */
