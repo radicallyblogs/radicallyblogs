@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "A mi esto de la navidad me la pela. Personas que se amabilizan por las fechas y después te vuelven a despreciar. Si es que hay que se miserables",
+    "imagenes": [],
+    "fechaLarga": "jue, 24 de diciembre de 2026",
+    "fechaCortas": "jue. 24 dic 2026",
+    "hora": "2:14 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-24T13:14:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Estoy terminando de pulir la nueva actualización de Diciembre de 2026 que incluirá nuevas funciones y añadiduras interactivas. Entre esas:\n\n- Barra de navegación flotante estable\ncon animación, y adaptada a los temas de color\n- Botón de búsqueda para filtrar cualquier publicación\nexistente y mostrarla en pantalla sin tener que ir hasta su cronología.\n\nDe momento eso, y luego mirare si implemento las funciones interactivas cuando las pruebe yo primero.",
     "imagenes": [],
     "fechaLarga": "mié, 23 de diciembre de 2026",
