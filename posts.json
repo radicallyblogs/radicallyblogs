@@ -140,7 +140,7 @@
     "fechaLarga": "dom, 13 de diciembre de 2026",
     "fechaCortas": "dom. 13 dic 2026",
     "hora": "12:56 p. m.",
-    "fijado": false,
+    "fijado": true,
     "fechaCreacion": "2026-12-13T11:56:00.000Z"
   },
   {
