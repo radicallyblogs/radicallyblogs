@@ -11,6 +11,16 @@
   },
   {
     "tipo": "clasico",
+    "texto": "Por que quisiste esto? yo solo quería decirte feliz navidad😫",
+    "imagenes": [],
+    "fechaLarga": "vie, 25 de diciembre de 2026",
+    "fechaCortas": "vie. 25 dic 2026",
+    "hora": "3:33 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-25T02:33:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "💔",
     "imagenes": [
       "images/post_img_1798162953607_new_0.jpg"
