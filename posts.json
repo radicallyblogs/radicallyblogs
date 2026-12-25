@@ -21,6 +21,16 @@
   },
   {
     "tipo": "clasico",
+    "texto": "+34 625678857",
+    "imagenes": [],
+    "fechaLarga": "vie, 25 de diciembre de 2026",
+    "fechaCortas": "vie. 25 dic 2026",
+    "hora": "4:01 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-25T03:01:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "+34625678857",
     "imagenes": [],
     "fechaLarga": "vie, 25 de diciembre de 2026",
