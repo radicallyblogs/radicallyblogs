@@ -1,6 +1,18 @@
 [
   {
     "tipo": "clasico",
+    "texto": "💔",
+    "imagenes": [
+      "images/post_img_1798162953607_new_0.jpg"
+    ],
+    "fechaLarga": "vie, 25 de diciembre de 2026",
+    "fechaCortas": "vie. 25 dic 2026",
+    "hora": "2:39 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-25T01:39:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "A mi esto de la navidad me la pela. Personas que se amabilizan por las fechas y después te vuelven a despreciar. Si es que hay que se miserables",
     "imagenes": [],
     "fechaLarga": "jue, 24 de diciembre de 2026",
