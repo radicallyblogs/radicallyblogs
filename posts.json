@@ -3561,6 +3561,18 @@
   },
   {
     "tipo": "photo_bloggy",
+    "texto": "📍📍",
+    "imagenes": [
+      "images/post_img_1798320641852_0.jpg"
+    ],
+    "fechaLarga": "mar, 15 de octubre de 2024",
+    "fechaCortas": "mar. 15 oct 2024",
+    "hora": "9:07 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-10-15T19:07:00.000Z"
+  },
+  {
+    "tipo": "photo_bloggy",
     "texto": "Ver la plenitud dentro de la necesidad",
     "imagenes": [
       "images/post_img_1798320464473_0.jpg"
