@@ -3560,6 +3560,18 @@
     "fechaCreacion": "2024-10-15T19:30:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Ver la plenitud dentro de la necesidad",
+    "imagenes": [
+      "images/post_img_1798320464473_0.jpg"
+    ],
+    "fechaLarga": "lun, 9 de septiembre de 2024",
+    "fechaCortas": "lun. 9 sep 2024",
+    "hora": "11:17 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-09-09T21:17:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Ha comenzado la cuenta regresiva del año, y hoy es cuando me da ese sentimiento de ver el tiempo pasar dejándonos atras.",
     "imagenes": [],
