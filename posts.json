@@ -4018,6 +4018,18 @@
     "fechaCreacion": "2024-03-07T17:13:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "",
+    "imagenes": [
+      "images/post_img_1798319960851_0.jpg"
+    ],
+    "fechaLarga": "mar, 5 de marzo de 2024",
+    "fechaCortas": "mar. 5 mar 2024",
+    "hora": "12:36 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-03-05T11:36:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Dentro de poco estará disponible mi primera novela llamada ¿Y si no somos gemelas? Esta será la primera parte de mi próximo álbum.",
     "imagenes": [],
