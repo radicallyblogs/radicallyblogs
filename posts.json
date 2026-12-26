@@ -1956,6 +1956,18 @@
     "fechaCreacion": "2026-03-09T21:50:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Siento que tan solo quedan horas...",
+    "imagenes": [
+      "images/post_img_1798322069073_0.jpeg"
+    ],
+    "fechaLarga": "mar, 3 de marzo de 2026",
+    "fechaCortas": "mar. 3 mar 2026",
+    "hora": "9:15 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-03-03T20:15:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Algo de estilo ligero y con mi pesada esencia*?*!*!*",
     "imagenes": [],
