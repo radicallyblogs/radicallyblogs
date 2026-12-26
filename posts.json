@@ -2269,6 +2269,18 @@
     "fechaCreacion": "2025-12-26T22:53:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "ÁRBOL DESDECORADO - ESTA NOCHE PRIMER VISTAZO DE MI ÚLTIMO ÁLBUM! <333",
+    "imagenes": [
+      "images/post_img_1798321495962_0.png"
+    ],
+    "fechaLarga": "vie, 26 de diciembre de 2025",
+    "fechaCortas": "vie. 26 dic 2025",
+    "hora": "10:36 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-12-26T21:36:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Vomitada extrema 3 echando el caño encima de la gente.",
     "imagenes": [],
