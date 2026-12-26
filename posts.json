@@ -4168,5 +4168,17 @@
     "hora": "1:30 a. m.",
     "fijado": false,
     "fechaCreacion": "2024-02-18T00:30:00.000Z"
+  },
+  {
+    "tipo": "photo_bloggy",
+    "texto": "Este es el nuevo formato de publicación para el blog media, es el primer diseño que utilizo para las fotos y videos, pero tengo otras cs en mente para esto :)",
+    "imagenes": [
+      "images/post_img_1798319928510_0.jpg"
+    ],
+    "fechaLarga": "sáb, 17 de febrero de 2024",
+    "fechaCortas": "sáb. 17 feb 2024",
+    "hora": "11:00 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-02-17T22:00:00.000Z"
   }
 ]
