@@ -3550,6 +3550,18 @@
     "fechaCreacion": "2024-10-19T09:48:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Gatita clinggy",
+    "imagenes": [
+      "images/post_img_1798320847054_0.jpg"
+    ],
+    "fechaLarga": "mié, 16 de octubre de 2024",
+    "fechaCortas": "mié. 16 oct 2024",
+    "hora": "10:23 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-10-16T08:23:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Cuando empiezo a sentir que algún lugar es mi hogar, este merma su permanencia.",
     "imagenes": [],
