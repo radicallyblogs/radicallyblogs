@@ -3600,6 +3600,18 @@
     "fechaCreacion": "2024-08-14T13:57:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Ahora estoy viviendo en un lugar donde prácticamente no hay nadie, por lo que me estoy tomando un tiempo para escribir.",
+    "imagenes": [
+      "images/post_img_1798320390549_0.jpg"
+    ],
+    "fechaLarga": "dom, 14 de julio de 2024",
+    "fechaCortas": "dom. 14 jul 2024",
+    "hora": "11:34 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-07-14T21:34:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Subir dos relatos y un tráiler en menos de 3 días es salvaje.",
     "imagenes": [],
