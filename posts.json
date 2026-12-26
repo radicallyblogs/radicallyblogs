@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Tan solo abrasémonos y olvidemos que alguna vez hubo algo malo entre nosotros",
+    "imagenes": [],
+    "fechaLarga": "sáb, 26 de diciembre de 2026",
+    "fechaCortas": "sáb. 26 dic 2026",
+    "hora": "11:01 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-26T22:01:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Odio las esperas mercadonienses🖕🏻",
     "imagenes": [],
     "fechaLarga": "sáb, 26 de diciembre de 2026",
