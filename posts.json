@@ -2814,6 +2814,18 @@
     "fechaCreacion": "2025-05-27T11:25:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "LOS CLASICOS Y MAS NUEVOS!!!",
+    "imagenes": [
+      "images/post_img_1798321144870_0.jpg"
+    ],
+    "fechaLarga": "sáb, 17 de mayo de 2025",
+    "fechaCortas": "sáb. 17 may 2025",
+    "hora": "1:53 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-05-16T23:53:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "¡LOS CLASICOS Y MAS NUEVOS!",
     "imagenes": [
