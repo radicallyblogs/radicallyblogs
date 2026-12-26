@@ -2890,6 +2890,18 @@
     "fechaCreacion": "2025-04-04T08:55:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "22",
+    "imagenes": [
+      "images/post_img_1798321086281_0.jpg"
+    ],
+    "fechaLarga": "dom, 23 de marzo de 2025",
+    "fechaCortas": "dom. 23 mar 2025",
+    "hora": "11:06 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-03-23T22:06:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Yo tengo mi propio puto enfoque, a mi nadie me la da.",
     "imagenes": [],
