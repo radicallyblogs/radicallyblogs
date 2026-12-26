@@ -3664,6 +3664,18 @@
     "fechaCreacion": "2024-06-18T17:29:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "frío hirviente, corazón hiriente",
+    "imagenes": [
+      "images/post_img_1798320146118_0.jpeg"
+    ],
+    "fechaLarga": "lun, 10 de junio de 2024",
+    "fechaCortas": "lun. 10 jun 2024",
+    "hora": "6:05 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-06-10T16:05:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Estoy diseñando el port de PC para la pagina de Loonermorejourney utilizando mi mas sentido trato por los formatos curvados y plegados",
     "imagenes": [],
