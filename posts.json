@@ -2473,6 +2473,18 @@
     "fechaCreacion": "2025-11-02T21:30:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "Pensamiento lateral",
+    "imagenes": [
+      "images/post_img_1798321319893_0.jpg"
+    ],
+    "fechaLarga": "dom, 19 de octubre de 2025",
+    "fechaCortas": "dom. 19 oct 2025",
+    "hora": "3:10 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-10-19T13:10:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Tantos sociópatas, narcisistas que hay en internet hablando de lo que creen saber cuando solo hacen monto con mas basura que trata temas \"actuales\" y ni saben mirar sus propios valores. Pero luego llego yo aflojando y entonces estoy fatal... Una puta mierda os coméis. ",
     "imagenes": [],
