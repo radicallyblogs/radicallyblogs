@@ -2207,6 +2207,18 @@
     "fechaCreacion": "2025-12-30T20:45:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "VUELVO A LA POESÍA POR UNA ÚLTIMA VEZ.\n\nTE PERDÍ PARA NAVIDAD 31.12",
+    "imagenes": [
+      "images/post_img_1798321575998_0.png"
+    ],
+    "fechaLarga": "mar, 30 de diciembre de 2025",
+    "fechaCortas": "mar. 30 dic 2025",
+    "hora": "9:45 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-12-30T20:45:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Si mañana no se de ti, ya no se que será de mi.",
     "imagenes": [],
