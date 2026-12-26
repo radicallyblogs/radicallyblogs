@@ -2183,6 +2183,18 @@
     "fechaCreacion": "2025-12-30T23:08:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "PREMIERE HORARIOS ZONA.\n\n23:00 PM ESPAÑA\n17:00 PM AMÉRICA LATINA",
+    "imagenes": [
+      "images/post_img_1798321841325_0.png"
+    ],
+    "fechaLarga": "mar, 30 de diciembre de 2025",
+    "fechaCortas": "mar. 30 dic 2025",
+    "hora": "11:10 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2025-12-30T22:10:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Premiere horarios zona.",
     "imagenes": [
