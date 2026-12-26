@@ -3292,6 +3292,18 @@
     "fechaCreacion": "2024-12-04T14:50:00.000Z"
   },
   {
+    "tipo": "photo_bloggy",
+    "texto": "2025",
+    "imagenes": [
+      "images/post_img_1798320891950_0.png"
+    ],
+    "fechaLarga": "mié, 4 de diciembre de 2024",
+    "fechaCortas": "mié. 4 dic 2024",
+    "hora": "12:18 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2024-12-03T23:18:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "2025",
     "imagenes": [
