@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Me declaro dominguero una vez más",
+    "imagenes": [],
+    "fechaLarga": "dom, 27 de diciembre de 2026",
+    "fechaCortas": "dom. 27 dic 2026",
+    "hora": "2:24 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-27T13:24:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Sinceramente creo que el blog está quedando de putisima madre. El formato es tan impecable a la vista, y la suavidad de navegación es tan cómoda. Por lo menos, la página en la versión de móvil, que está mucho más pulida por razones muy obvias. De todas formas al blog de escritorio que ya se ve bien, le faltan algunos retoques de estética, y le pienso meter unas mejoras muy duras, MUY DURAS (A los dos)🤘🏻🔥",
     "imagenes": [],
     "fechaLarga": "dom, 27 de diciembre de 2026",
