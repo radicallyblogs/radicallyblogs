@@ -1,5 +1,17 @@
 [
   {
+    "tipo": "photo_bloggy",
+    "texto": "2026-04-03 Foto de archivo que me gusta mucho por las sombras marcadas del plano y el ángulo ligero caído. Hecha con una relación de 3:4 en el atardecer sin cambios de luz en la cámara. Yo le llamo, plano estrellado por como los colores se ven tan adheridos.",
+    "imagenes": [
+      "images/post_img_1798475645762_0.jpeg"
+    ],
+    "fechaLarga": "lun, 28 de diciembre de 2026",
+    "fechaCortas": "lun. 28 dic 2026",
+    "hora": "5:20 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-28T16:20:00.000Z"
+  },
+  {
     "tipo": "clasico",
     "texto": "Las dos de la tarde casi, y yo aquí con la ropa de dormir y sin ducharme 😮‍💨",
     "imagenes": [],
