@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Una de las paranoias más grandes que te pueden ocurrir es cuando te quedas dormido y dejas el ordenador abierto. Y más cuando sabes que ya han violado tu privacidad en el pasado ",
+    "imagenes": [],
+    "fechaLarga": "lun, 28 de diciembre de 2026",
+    "fechaCortas": "lun. 28 dic 2026",
+    "hora": "9:57 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-28T08:57:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Ojalá hoy vea un candilazo en el cielo 💢",
     "imagenes": [],
     "fechaLarga": "dom, 27 de diciembre de 2026",
