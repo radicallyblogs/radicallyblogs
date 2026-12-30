@@ -1,6 +1,18 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Que hermosa vida ❤️‍🩹",
+    "imagenes": [
+      "images/post_img_1798644408746_new_0.jpg"
+    ],
+    "fechaLarga": "mié, 30 de diciembre de 2026",
+    "fechaCortas": "mié. 30 dic 2026",
+    "hora": "4:26 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-30T15:26:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Anoche se cumplió un año de uno de mis poemas publicados más emblemáticos, por no decir el que más. Un punto de inflexión que marcó mi proyecto de arte.\n\n- Árbol desdecorado 💙 (27-12-2025)",
     "imagenes": [
       "images/post_img_1798572281910_new_0.png",
