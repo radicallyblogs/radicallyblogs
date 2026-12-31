@@ -1,5 +1,15 @@
 [
   {
+    "tipo": "clasico",
+    "texto": "¡¡¡FELIZ AÑO 2027 A TODOS!!!",
+    "imagenes": [],
+    "fechaLarga": "vie, 1 de enero de 2027",
+    "fechaCortas": "vie. 1 ene 2027",
+    "hora": "12:03 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-31T23:03:00.000Z"
+  },
+  {
     "tipo": "photo_bloggy",
     "texto": "2026, UN AÑO DE ESCRITURA GENIAL! POR MAS PESADA QUE FUESE MI AUSENCIA EN CUANTO A NOVEDADES.\n\nCONSEGUIMOS EL FEATURING DE POESÍA DONDE NOS AMAMOS CON CADA LETRA, UN MONTON DE NUEVOS VERSOS PARA COMPONER, Y UNA NUEVA EXPRESIÓN ARTISTICA DIGNA DE ENSEÑAR.\n\nEL PROYECTO DE UN DESCENSO AL ASCENSO SIGUE VIVO Y PREPARADO PARA DARLO TODO!\n\nMUCHAS GRACIAS POR ESTA OPORTUNIDAD DE SER LA VOZ DEL AMOR PARA EL MUNDO.",
     "imagenes": [
