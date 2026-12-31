@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Pos pinta bien",
+    "imagenes": [],
+    "fechaLarga": "jue, 31 de diciembre de 2026",
+    "fechaCortas": "jue. 31 dic 2026",
+    "hora": "10:59 a. m.",
+    "fijado": false,
+    "fechaCreacion": "2026-12-31T09:59:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "Ojalá hoy sea un buen día",
     "imagenes": [],
     "fechaLarga": "jue, 31 de diciembre de 2026",
