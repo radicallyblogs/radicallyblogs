@@ -7,7 +7,7 @@
   <meta name="description" content="Blog personal publico con posts frecuentes, sección media y artículos con estilo estética social media en web.">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
@@ -480,6 +480,45 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
             observadorUltimoPost.observe(badge);
         }
 
+        function configurarBotonesVerMas(container) {
+            container.querySelectorAll('.post-content').forEach(contenido => {
+                const estiloTexto = getComputedStyle(contenido);
+                const alturaLinea = parseFloat(estiloTexto.lineHeight);
+                if (!Number.isFinite(alturaLinea)) return;
+
+                const alturaColapsada = alturaLinea * 10;
+                if (contenido.scrollHeight <= alturaColapsada + 1) return;
+
+                contenido.classList.add('post-text-collapsible');
+                contenido.style.maxHeight = `${alturaColapsada}px`;
+
+                const boton = document.createElement('button');
+                boton.type = 'button';
+                boton.className = 'post-expand-button';
+                boton.textContent = 'Ver más';
+                boton.style.font = estiloTexto.font;
+                boton.style.lineHeight = estiloTexto.lineHeight;
+                boton.setAttribute('aria-expanded', 'false');
+                contenido.insertAdjacentElement('afterend', boton);
+            });
+        }
+
+        document.addEventListener('click', event => {
+            const boton = event.target.closest('.post-expand-button');
+            if (!boton) return;
+
+            const contenido = boton.previousElementSibling;
+            if (!contenido?.classList.contains('post-text-collapsible')) return;
+
+            const expandido = boton.getAttribute('aria-expanded') === 'true';
+            const alturaLinea = parseFloat(getComputedStyle(contenido).lineHeight);
+            contenido.style.maxHeight = expandido
+                ? `${alturaLinea * 10}px`
+                : `${contenido.scrollHeight}px`;
+            boton.setAttribute('aria-expanded', String(!expandido));
+            boton.textContent = expandido ? 'Ver más' : 'Mostrar menos';
+        });
+
         function renderizarFeedPosts() {
     const container = document.getElementById('feed-posts');
     if (!container) return;
@@ -502,6 +541,7 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
         pinnedSection.style.display = postsFijados.length > 0 ? 'block' : 'none';
         if (!enBusqueda) {
             pinnedContainer.innerHTML = postsFijados.map(post => generarHtmlPost(post)).join('');
+            configurarBotonesVerMas(pinnedContainer);
         }
     }
 
@@ -548,6 +588,7 @@ fechaPhoto = obtenerFechaPublicacion(post, fechaPhoto);
         htmlPosts.push(`<p class="feed-search-empty">${mensajeVacio}</p>`);
     }
     container.innerHTML = htmlPosts.join('');
+    configurarBotonesVerMas(container);
     observarUltimoPost();
 
     const estadoBusqueda = document.getElementById('feedSearchStatus');

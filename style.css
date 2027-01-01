@@ -2744,3 +2744,37 @@ body.dark-mode .mobile-controls.is-collapsed .mobile-collapsed-toggle {
         animation-iteration-count: 1 !important;
     }
 }
+
+.post-content.post-text-collapsible {
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+}
+
+.post-expand-button {
+    appearance: none;
+    display: block;
+    margin: 6px 0 10px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    line-height: inherit;
+    text-align: left;
+}
+
+.post-expand-button:hover {
+    text-decoration: underline;
+}
+
+.post-expand-button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .post-content.post-text-collapsible {
+        transition-duration: 0.01ms;
+    }
+}
