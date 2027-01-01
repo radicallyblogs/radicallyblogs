@@ -2747,7 +2747,7 @@ body.dark-mode .mobile-controls.is-collapsed .mobile-collapsed-toggle {
 
 .post-content.post-text-collapsible {
     overflow: hidden;
-    transition: max-height 0.35s ease;
+    transition: max-height 0.18s ease-out;
 }
 
 .post-expand-button {
@@ -2757,15 +2757,24 @@ body.dark-mode .mobile-controls.is-collapsed .mobile-collapsed-toggle {
     padding: 0;
     border: 0;
     background: none;
-    color: inherit;
+    color: #777777;
     cursor: pointer;
     font: inherit;
     line-height: inherit;
     text-align: left;
 }
 
+body.dark-mode .post-expand-button {
+    color: #c4c4c4;
+}
+
 .post-expand-button:hover {
     text-decoration: underline;
+    color: #555555;
+}
+
+body.dark-mode .post-expand-button:hover {
+    color: #ffffff;
 }
 
 .post-expand-button:focus-visible {
