@@ -1,6 +1,16 @@
 [
   {
     "tipo": "clasico",
+    "texto": "Me encantaría poder capturar cada atardecer aun que no estuviese presente en ellos. Sería como una colección de atardeceres ",
+    "imagenes": [],
+    "fechaLarga": "sáb, 2 de enero de 2027",
+    "fechaCortas": "sáb. 2 ene 2027",
+    "hora": "5:23 p. m.",
+    "fijado": false,
+    "fechaCreacion": "2027-01-02T16:23:00.000Z"
+  },
+  {
+    "tipo": "clasico",
     "texto": "¡¡¡FELIZ AÑO 2027 A TODOS!!!",
     "imagenes": [],
     "fechaLarga": "vie, 1 de enero de 2027",
